@@ -1,0 +1,4 @@
+mileo.live, www.mileo.live {
+  tls /certs/origin.pem /certs/origin-key.pem
+  reverse_proxy portal:3000
+}
